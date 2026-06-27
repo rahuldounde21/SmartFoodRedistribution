@@ -2,7 +2,7 @@
 
 A full-stack application built with React, Node.js, Express, MongoDB, and Tailwind CSS. The system connects Donors, Volunteers, and NGOs with role-based authentication, food request workflows, and location mapping.
 
-## Project Structure
+## Project Structure 
 
 - `backend/` - Express API, authentication, role-based routes, MongoDB models
 - `frontend/` - React application with role-based dashboards and Leaflet map integration
